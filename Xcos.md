@@ -7,7 +7,7 @@
 \
 3.1. Example 1 - Continuous Stirred Tank with Heating
 \
-3.2. Example 2 - Continuous Stirred Tank Reactor with Van de Vusse Kinetic  
+3.2. Example 2 - [Continuous Stirred Tank Reactor with Van de Vusse Kinetic](https://github.com/NEOEQ/Xcos/blob/master/Xcos-Tank%20Reactor.zcos)  
 
 ## 1. Introduction
 Welcome to the Wiki page of Xcos projects applied to engineering. The purpose of this group is to make available Xcos engineering projects for academic projects.
