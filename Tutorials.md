@@ -1,4 +1,4 @@
-# Welcome to the Xcos Projects Wiki page. 
+# Tutorials Page
 
 ## Contents
 1. [Introduction](https://github.com/NEOEQ/Xcos/wiki/Xcos/_edit#1-introduction)
