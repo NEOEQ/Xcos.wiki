@@ -11,5 +11,4 @@ In this example, a stirred tank is used to heat a fluid stream that is continuou
 The tank, containing volume <img src="https://latex.codecogs.com/gif.latex?V" title="V" /> of liquid, is fed with volumetric flow stream <img src="https://latex.codecogs.com/gif.latex?f(t)" title="f(t)" /> with inlet temperature <img src="https://latex.codecogs.com/gif.latex?T_{i}" title="T_{i}" />. The system is heated by a steam stream with mass flow rate of <img src="https://latex.codecogs.com/gif.latex?w(t)" title="w(t)"/> , with output temperature <img src="https://latex.codecogs.com/gif.latex?T_{s}" title="T_{s}" />. The product stream leaves the tank with volumetric flow rate <img src="https://latex.codecogs.com/gif.latex?f_{s}" title="f_{s}" /> and temperature <img src="https://latex.codecogs.com/gif.latex?T" title="T" />.
 
 The next Figure illustrates the Tank. 
-
-![f](https://github.com/NEOEQ/Xcos/blob/master/examples/Continuous%20Stirred%20Tank%20with%20Heating/figure_1.tif)
+![](https://github.com/NEOEQ/Xcos/blob/master/examples/Continuous%20Stirred%20Tank%20with%20Heating/Diagrama1.jpeg)
